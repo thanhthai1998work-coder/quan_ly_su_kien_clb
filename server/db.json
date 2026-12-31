@@ -1,0 +1,214 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "name": "Workshop Git và GitHub cho người mới",
+      "date": "2027-01-16",
+      "startTime": "08:30",
+      "endTime": "11:30",
+      "mode": "offline",
+      "location": "Phòng máy B203, nhà B",
+      "meetingUrl": "",
+      "maxSeats": 40
+    },
+    {
+      "id": "2",
+      "name": "Hỏi đáp cùng cựu thành viên: Tìm chỗ thực tập đầu tiên",
+      "date": "2027-01-28",
+      "startTime": "19:30",
+      "endTime": "21:00",
+      "mode": "online",
+      "location": "",
+      "meetingUrl": "https://meet.example.com/clb-thuc-tap",
+      "maxSeats": 200
+    },
+    {
+      "id": "3",
+      "name": "Ngày hội tuyển thành viên học kỳ 2",
+      "date": "2027-02-28",
+      "startTime": "07:30",
+      "endTime": "16:30",
+      "mode": "offline",
+      "location": "Sân trước thư viện",
+      "meetingUrl": "",
+      "maxSeats": 300
+    },
+    {
+      "id": "4",
+      "name": "Buổi chia sẻ: Đọc code của người khác",
+      "date": "2027-03-10",
+      "startTime": "20:00",
+      "endTime": "21:30",
+      "mode": "online",
+      "location": "",
+      "meetingUrl": "https://meet.example.com/clb-doc-code",
+      "maxSeats": 100
+    },
+    {
+      "id": "5",
+      "name": "Cuộc thi lập trình 24 giờ: vòng chung kết",
+      "date": "2027-04-17",
+      "startTime": "07:00",
+      "endTime": "21:00",
+      "mode": "offline",
+      "location": "Hội trường A, tầng 3",
+      "meetingUrl": "",
+      "maxSeats": 120
+    },
+    {
+      "id": "6",
+      "name": "Dọn rác bờ sông cùng CLB Môi trường",
+      "date": "2027-05-23",
+      "startTime": "06:00",
+      "endTime": "09:30",
+      "mode": "offline",
+      "location": "Công viên ven sông, cổng số 2",
+      "meetingUrl": "",
+      "maxSeats": 60
+    },
+    {
+      "id": "7",
+      "name": "Lớp thiết kế poster bằng Figma",
+      "date": "2027-08-19",
+      "startTime": "19:00",
+      "endTime": "21:30",
+      "mode": "online",
+      "location": "",
+      "meetingUrl": "https://meet.example.com/clb-figma",
+      "maxSeats": 80
+    },
+    {
+      "id": "8",
+      "name": "Đêm nhạc gây quỹ học bổng",
+      "date": "2027-11-20",
+      "startTime": "18:30",
+      "endTime": "21:30",
+      "mode": "offline",
+      "location": "Sân khấu ngoài trời, khu ký túc xá",
+      "meetingUrl": "",
+      "maxSeats": 500
+    },
+    {
+      "id": "9",
+      "name": "Họp tổng kết hoạt động năm 2026",
+      "date": "2026-12-20",
+      "startTime": "14:00",
+      "endTime": "16:30",
+      "mode": "offline",
+      "location": "Phòng họp 105, nhà A",
+      "meetingUrl": "",
+      "maxSeats": 45
+    },
+    {
+      "id": "10",
+      "name": "Talkshow: Một ngày của lập trình viên frontend",
+      "date": "2026-11-26",
+      "startTime": "19:30",
+      "endTime": "21:00",
+      "mode": "online",
+      "location": "",
+      "meetingUrl": "https://meet.example.com/clb-frontend",
+      "maxSeats": 250
+    },
+    {
+      "id": "11",
+      "name": "Giải cờ vua mở rộng",
+      "date": "2026-10-18",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "mode": "offline",
+      "location": "Nhà thi đấu đa năng",
+      "meetingUrl": "",
+      "maxSeats": 64
+    },
+    {
+      "id": "12",
+      "name": "Đón tân sinh viên khóa mới",
+      "date": "2026-09-12",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "mode": "offline",
+      "location": "Hội trường A, tầng 1",
+      "meetingUrl": "",
+      "maxSeats": 400
+    },
+    {
+      "id": "13",
+      "name": "Lớp ôn tập Cấu trúc dữ liệu trước kỳ thi",
+      "date": "2026-06-07",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "mode": "online",
+      "location": "",
+      "meetingUrl": "https://meet.example.com/clb-on-tap",
+      "maxSeats": 90
+    },
+    {
+      "id": "14",
+      "name": "Tham quan bảo tàng Lịch sử",
+      "date": "2026-04-25",
+      "startTime": "08:00",
+      "endTime": "11:30",
+      "mode": "offline",
+      "location": "Cổng chính bảo tàng",
+      "meetingUrl": "",
+      "maxSeats": 35
+    }
+  ],
+  "registrations": [
+    {
+      "id": "1",
+      "eventId": "1",
+      "fullName": "Trần Minh Khôi",
+      "email": "minhkhoi@example.com"
+    },
+    {
+      "id": "2",
+      "eventId": "1",
+      "fullName": "Lê Thu Hà",
+      "email": "thuha@example.com"
+    },
+    {
+      "id": "3",
+      "eventId": "1",
+      "fullName": "Phạm Quốc Bảo",
+      "email": "quocbao@example.com"
+    },
+    {
+      "id": "4",
+      "eventId": "2",
+      "fullName": "Lê Thu Hà",
+      "email": "thuha@example.com"
+    },
+    {
+      "id": "5",
+      "eventId": "2",
+      "fullName": "Đỗ Ngọc Ánh",
+      "email": "ngocanh@example.com"
+    },
+    {
+      "id": "6",
+      "eventId": "5",
+      "fullName": "Phạm Quốc Bảo",
+      "email": "quocbao@example.com"
+    },
+    {
+      "id": "7",
+      "eventId": "9",
+      "fullName": "Trần Minh Khôi",
+      "email": "minhkhoi@example.com"
+    },
+    {
+      "id": "8",
+      "eventId": "9",
+      "fullName": "Vũ Hải Đăng",
+      "email": "haidang@example.com"
+    },
+    {
+      "id": "9",
+      "eventId": "11",
+      "fullName": "Bùi Gia Hân",
+      "email": "giahan@example.com"
+    }
+  ]
+}

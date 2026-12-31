@@ -1,0 +1,57 @@
+/* Chỉ quét class trong thư mục src */
+@import 'tailwindcss' source('./');
+
+@theme {
+  --font-sans: 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-slab: 'Alfa Slab One', 'Be Vietnam Pro', serif;
+
+  --color-mist: #e8efea; /* nền trang */
+  --color-ink: #17302a; /* chữ chính */
+  --color-muted: #4b625a; /* chữ phụ */
+  --color-line: #c4d2ca; /* đường kẻ, viền */
+  --color-leaf: #0b6b47; /* xanh lá: nút chính, thứ Bảy */
+  --color-holiday: #c2271d; /* đỏ: Chủ nhật, lỗi, xóa */
+  --color-sun: #f6c945; /* vàng: mục menu đang mở */
+}
+
+@layer base {
+  body {
+    @apply bg-mist text-ink font-sans antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-ink outline-2 outline-offset-2;
+  }
+}
+
+/* Các kiểu nút dùng lại ở nhiều nơi */
+@layer components {
+  .btn {
+    @apply inline-flex min-h-11 cursor-pointer items-center justify-center rounded-md border border-transparent whitespace-nowrap px-4 font-semibold;
+    @apply disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-primary {
+    @apply bg-leaf enabled:hover:bg-ink text-white;
+  }
+
+  a.btn-primary {
+    @apply hover:bg-ink;
+  }
+
+  .btn-secondary {
+    @apply border-line text-ink enabled:hover:border-ink bg-white;
+  }
+
+  a.btn-secondary {
+    @apply hover:border-ink;
+  }
+
+  .btn-danger {
+    @apply border-line text-holiday enabled:hover:border-holiday bg-white;
+  }
+
+  .btn-danger-solid {
+    @apply bg-holiday enabled:hover:bg-ink text-white;
+  }
+}
