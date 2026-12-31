@@ -2,7 +2,7 @@
 
 Ứng dụng web xem, thêm, sửa, xóa sự kiện của câu lạc bộ. Làm bằng Vite, React, TypeScript, Tailwind CSS, React Router và axios. Dữ liệu lưu qua API giả lập json-server.
 
-**Video giới thiệu:** _(dán đường dẫn Google Drive vào đây, nhớ mở quyền xem public)_
+**Video giới thiệu:** _https://drive.google.com/file/d/1wE8D1QyzoMi317jbHqEI3Cvo6OYRojTy/view?usp=sharing_
 
 ## Cài đặt và chạy
 
